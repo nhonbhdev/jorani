@@ -1,0 +1,11 @@
+/* Áp dụng font Proto Mono cho toàn bộ trang */
+body, html {
+    font-family: 'Proto Mono', monospace !important;
+}
+
+/* Ghi đè cho các thành phần Bootstrap thường set font riêng */
+h1, h2, h3, h4, h5, h6,
+.navbar, .btn, .table, .form-control,
+.label, .badge, .dropdown-menu, .modal, input, button, select, textarea {
+    font-family: 'Proto Mono', monospace !important;
+}
